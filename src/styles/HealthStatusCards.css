@@ -1,0 +1,30 @@
+import React from "react";
+import "../styles/Cards.css";
+
+const HealthStatusCards = () => {
+
+  const stats = [
+    { title: "Total Patients", value: 1240 },
+    { title: "Doctors Available", value: 85 },
+    { title: "Appointments Today", value: 230 },
+    { title: "Emergency Cases", value: 12 }
+  ];
+
+  return (
+
+    <div className="cards-container">
+
+      {stats.map((item,index)=>(
+        <div className="card" key={index}>
+          <h3>{item.title}</h3>
+          <p>{item.value}</p>
+        </div>
+      ))}
+
+    </div>
+
+  );
+
+};
+
+export default HealthStatusCards;

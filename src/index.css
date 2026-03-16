@@ -1,0 +1,33 @@
+:root {
+  --primary-blue: #4318ff;
+  --grid-line: #e0e0e0; /* Subtle default */
+  --accent-red: #8b0000; /* Deep Red for section separators */
+  --bg-light: #f4f7fe;
+}
+
+body {
+  margin: 0;
+  background-color: var(--bg-light);
+  font-family: 'DM Sans', sans-serif;
+}
+
+/* Custom Grid Separator Class */
+.section-border-right {
+  border-right: 2px solid var(--accent-red);
+}
+
+.section-border-bottom {
+  border-bottom: 2px solid #000000;
+}
+
+.glass-card {
+  background: white;
+  border-radius: 20px;
+  padding: 20px;
+  box-shadow: 0px 18px 40px rgba(112, 144, 176, 0.12);
+  transition: transform 0.2s;
+}
+
+.glass-card:hover {
+  transform: translateY(-5px);
+}

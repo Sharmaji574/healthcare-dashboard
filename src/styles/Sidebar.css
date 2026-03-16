@@ -1,0 +1,26 @@
+
+.sidebar {
+  width: 280px;
+  background: white;
+  padding: 40px 20px;
+  display: flex;
+  flex-direction: column;
+  border-right: 1px solid #f1f1f1;
+}
+
+.sidebar-item {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 16px;
+  color: #a3aed0;
+  font-weight: 600;
+  border-radius: 15px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.sidebar-item.active {
+  background: #f4f7fe;
+  color: #4318ff;
+}
